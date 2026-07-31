@@ -1,3 +1,4 @@
-nombre = Lina
-edad = 30
-print()
+nombre = "Lina"
+rol = "DevOps Engineer"
+edad = 5
+print(f"Soy {nombre}, trabajo como {rol} hace {edad} años ")
