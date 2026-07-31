@@ -1,1 +1,1 @@
-Ejercicios de p+ractica DevOps
+Ejercicios de práctica DevOps
